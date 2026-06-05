@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "network": "stellar:testnet",
+  "project": "08-smart-contract-microloan-",
+  "hash": "b2ec980d4e6baa67be9ae5d8de0100460969fb568e91c5c9f4326aa2051c05e5",
+  "ledger": 2931695,
+  "source": "GDSUZ246QLWBMDNGASMFIEXS5OKSHXUE7RMO6Q6QD23RTBO2LAW6ZLSD",
+  "destination": "GCEKJ6XUZFCE7OHH4BOPNCMGC5KXJUGQG4OUJEBSYYIJ44GZYYFRSCND",
+  "amount": "1 XLM",
+  "explorer": "https://stellar.expert/explorer/testnet/tx/b2ec980d4e6baa67be9ae5d8de0100460969fb568e91c5c9f4326aa2051c05e5",
+  "testedAt": "2026-06-05T14:35:04.816Z"
+}
